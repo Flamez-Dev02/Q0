@@ -1,5 +1,12 @@
 # Queue-Zero (Q0)
-## Smart Banking Queue Management and Customer Assistance Platform
+## Smart Banking Queue Management and Customer Assistance Platform|
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Cloudflare Turnstile](https://img.shields.io/badge/Cloudflare_Turnstile-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+
 
 Queue-Zero (Q0) is a demonstration prototype designed to reduce congestion and waiting times across commercial bank branches in Nigeria.
 
@@ -258,3 +265,6 @@ The application is deployed using Vercel connected to GitHub:
 - [ ] Phase 8: Testing, Edge Cases & Mobile Validation
 - [ ] Phase 9: Final Deployment Documentation and Peer Review
 - [ ] Phase 10: Bank Pilot Proposal & Live Demonstration Script
+
+## AUTHOR
+DANIEL IYANDA 
